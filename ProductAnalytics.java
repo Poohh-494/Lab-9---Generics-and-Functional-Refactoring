@@ -80,6 +80,13 @@ public class ProductAnalytics {
         .anyMatch(p -> p.stock()==0);
     }
 }
+    //หรือ
+    /*public boolean hasProductOutOfStock() {
+        return productCatalog.stream()
+        .filter(p->p.stock()==0)
+        .count()>0;
+    }*/
+
     /*public boolean hasProductOutOfStock() {
         for (Product p : productCatalog) {
             if (p.stock() == 0) {
